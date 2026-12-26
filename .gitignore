@@ -1,0 +1,53 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+data/raw/
+data/processed/
+data/outputs/
+.env.*
+!.env.example
+*.pem
+*.key
+.github/hooks/
+.github/agents/
+*.duckdb*
+*.parquet
+*.zip
+*.sqlite*
+*.pfx
+*.p12
+.streamlit/*secrets*.toml
+!.streamlit/secrets.example.toml
+*.csv
+.github/modernize/
+
+# Unrelated local repository and former GitHub Desktop folder
+/my-project/
+/1797833337810-zippto_night_owl_v1.1/
+/reports/figures/
+/reports/*.md
+!/reports/final_report.md
